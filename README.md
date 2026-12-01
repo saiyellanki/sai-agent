@@ -13,7 +13,7 @@ I architect governance systems that make enterprise AI trustworthy at scale.
 - **15+ SaaS AI applications** reviewed weekly against the framework
 - **Model Risk Management** (SR 11-7 / OCC 2011-12) for AI/ML deployments in banking
 - Co-led **enterprise GDPR compliance** for a global Fortune 500 firm
-- IEEE-published researcher: [Geoprivacy API Compliance (IEEE COMPSAC 2016)](https://doi.org/10.1109/COMPSAC.2016.126)
+- IEEE-published researcher: [Geoprivacy API Compliance (IEEE COMPSAC 2016)](https://doi.org/10.1109/COMPSAC.2016.87)
 
 ## Active Projects
 

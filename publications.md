@@ -184,6 +184,6 @@ Authors, as recorded by Crossref: Saikrishna Yellanki, Dale Lindskog, Pavol Zava
 - Citation page: [publications/geoprivacy-compsac-2016.html](publications/geoprivacy-compsac-2016.html)
 - Citation: Yellanki, S., Lindskog, D., Zavarsky, P., & Ruhl, R. (2016). Customizing IETF RFC 6280 Geopriv for Compliance of Wi-Fi Positioning System APIs with Privacy Laws. In 2016 IEEE 40th Annual Computer Software and Applications Conference (COMPSAC) (pp. 410-415). IEEE. https://doi.org/10.1109/COMPSAC.2016.87
 
-The portfolio homepage still prints DOI 10.1109/COMPSAC.2016.126. Crossref assigns that DOI to a different COMPSAC 2016 article, *Hands-On Labs for Learning Mobile and NoSQL Database Security* (Guo, Qian, and Yang). This list uses 10.1109/COMPSAC.2016.87. No public PDF was verified for the Geoprivacy paper, so none is linked.
+No public PDF was verified for the Geoprivacy paper, so none is linked.
 
 Affiliation on the 2016 paper is not stated here. Crossref did not return one, and this page does not add one.
