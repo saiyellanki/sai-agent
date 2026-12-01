@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saiyellanki.github.io/sai-agent/sitemap.xml
