@@ -50,6 +50,31 @@ KW  - critical infrastructure
 ER  - 
 TY  - GEN
 AU  - Yellanki, Saikrishna
+TI  - Adopting Better Cryptography: A Practical Guide for Organizations
+PY  - 2026
+DA  - 2026/12/03
+DO  - 10.5281/zenodo.24792069
+PB  - Zenodo
+ET  - v1.0
+M3  - Preprint
+UR  - https://doi.org/10.5281/zenodo.24792069
+L1  - https://zenodo.org/records/24792069/files/adopting-better-cryptography.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.24792068
+KW  - post-quantum cryptography
+KW  - PQC migration
+KW  - ML-KEM
+KW  - ML-DSA
+KW  - hybrid key exchange
+KW  - crypto-agility
+KW  - cryptographic bill of materials (CBOM)
+KW  - CNSA 2.0
+KW  - TLS 1.3
+KW  - key management
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
 TI  - Areas of Information Security in the AI Age: Programs, Roles, Skills, Technologies, and Industry Compliance
 PY  - 2026
 DA  - 2026/11/30
