@@ -7,7 +7,7 @@ Saikrishna (Sai) Yellanki, writing independently.
 - Site: [https://saiyellanki.github.io/sai-agent/](https://saiyellanki.github.io/sai-agent/)
 - HTML list: [publications.html](publications.html)
 
-The ten Zenodo works below were published on 30 November 2026, version 1.0, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The title link is the version 1.0 DOI. The concept DOI is the latest or all-versions DOI.
+The eleven Zenodo works below were published on 30 November 2026 and 3 December 2026, version 1.0, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The title link is the version 1.0 DOI. The concept DOI is the latest or all-versions DOI.
 
 BibTeX: [publications.bib](publications.bib). RIS: [publications.ris](publications.ris).
 
@@ -42,6 +42,21 @@ The United States has no single cybersecurity law.
 - Zenodo record: [https://zenodo.org/records/24699406](https://zenodo.org/records/24699406)
 - Citation page: [publications/one-control-set.html](publications/one-control-set.html)
 - Citation: Yellanki, S. (2026). One Control Set, Many Regimes: A Practitioner's Map of U.S. Cybersecurity Law, Incident Clocks and NIST CSF 2.0 Crosswalks, Sector by Sector (Version 1.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24699406
+
+### [Adopting Better Cryptography: A Practical Guide for Organizations](https://doi.org/10.5281/zenodo.24792069)
+
+Late 2026 brought a factoring record for RSA-896 using AI-assisted GPU software, an unsupported rumor that RSA-2048 had been broken, a theoretical quantum attack on module lattices judged impractical by independent reviewers, and statements from U.S. agencies, major technology companies, Cloudflare and Germany's BSI urging faster migration to post-quantum cryptography.
+
+- Type: Preprint (Zenodo resource type: Preprint)
+- Zenodo version field: v1.0
+- Published: 3 December 2026
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.24792069](https://doi.org/10.5281/zenodo.24792069)
+- Concept DOI (all versions): [10.5281/zenodo.24792068](https://doi.org/10.5281/zenodo.24792068)
+- PDF: [adopting-better-cryptography.pdf](https://zenodo.org/records/24792069/files/adopting-better-cryptography.pdf)
+- Zenodo record: [https://zenodo.org/records/24792069](https://zenodo.org/records/24792069)
+- Citation page: [publications/adopting-better-cryptography.html](publications/adopting-better-cryptography.html)
+- Citation: Yellanki, S. (2026). Adopting Better Cryptography: A Practical Guide for Organizations (Version v1.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24792069
 
 ## AI Security, Governance & Privacy
 
