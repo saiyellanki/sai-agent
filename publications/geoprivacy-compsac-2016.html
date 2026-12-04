@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com">
     <title>Customizing IETF RFC 6280 Geopriv for Compliance of Wi-Fi Positioning System APIs with Privacy Laws | Sai Yellanki</title>
     <meta name="description" content="Conference paper in IEEE COMPSAC 2016. Customizing IETF RFC 6280 Geopriv for Compliance of Wi-Fi Positioning System APIs with Privacy Laws DOI…">
     <meta name="robots" content="index, follow">
@@ -113,32 +115,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script>
-
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    },
-                    colors: {
-                        brand: {
-                            black: '#090D16',
-                            dark: '#0F172A',
-                            card: '#1E293B',
-                            emerald: '#10B981',
-                            teal: '#14B8A6',
-                            slate: '#64748B',
-                        }
-                    }
-                }
-            }
-        }
-
-    </script>
+    <link rel="stylesheet" href="../assets/site.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous">
     <style>
         body {
             background-color: #090D16;
@@ -177,7 +155,7 @@
                 <div class="flex flex-wrap items-center gap-3">
                     <a href="../index.html" class="text-2xl md:text-3xl font-extrabold tracking-tight text-white hover:text-brand-emerald">SAIKRISHNA (SAI) YELLANKI</a>
                     <span class="px-2.5 py-0.5 rounded text-xs font-semibold bg-brand-emerald/15 text-brand-emerald border border-brand-emerald/30">PUBLICATIONS</span>
-                    <button onclick="toggleTheme()" class="ml-2 px-2.5 py-1 rounded bg-brand-card text-xs font-semibold text-slate-300 border border-brand-card hover:text-white transition flex items-center gap-1.5" title="Toggle Light/Dark Theme" type="button">
+                    <button type="button" data-theme-toggle class="ml-2 px-2.5 py-1 rounded bg-brand-card text-xs font-semibold text-slate-300 border border-brand-card hover:text-white transition flex items-center gap-1.5" title="Toggle Light/Dark Theme">
                         <i id="theme-icon" class="fa-solid fa-sun text-brand-teal"></i> <span id="theme-text">Light Mode</span>
                     </button>
                 </div>
@@ -190,10 +168,10 @@
                 <a href="../publications.html" class="flex-1 md:flex-initial text-center px-4 py-2 bg-brand-emerald/10 hover:bg-brand-emerald/20 text-brand-emerald text-sm font-bold rounded-lg transition duration-200 border border-brand-emerald/30">
                     <i class="fa-solid fa-book-open mr-2"></i>Publications
                 </a>
-                <a href="https://orcid.org/0009-0006-6933-6671" target="_blank" rel="noopener" class="flex-1 md:flex-initial text-center px-4 py-2 bg-brand-card hover:bg-slate-800 text-slate-200 text-sm font-medium rounded-lg transition duration-200 border border-slate-700/50">
+                <a href="https://orcid.org/0009-0006-6933-6671" target="_blank" rel="noopener noreferrer" class="flex-1 md:flex-initial text-center px-4 py-2 bg-brand-card hover:bg-slate-800 text-slate-200 text-sm font-medium rounded-lg transition duration-200 border border-slate-700/50">
                     <i class="fa-brands fa-orcid mr-2 text-brand-emerald"></i>ORCID
                 </a>
-                <a href="https://linkedin.com/in/hellosai" target="_blank" rel="noopener" class="flex-1 md:flex-initial text-center px-4 py-2 bg-brand-emerald hover:bg-brand-emerald/90 text-brand-black text-sm font-bold rounded-lg transition duration-200">
+                <a href="https://linkedin.com/in/hellosai" target="_blank" rel="noopener noreferrer" class="flex-1 md:flex-initial text-center px-4 py-2 bg-brand-emerald hover:bg-brand-emerald/90 text-brand-black text-sm font-bold rounded-lg transition duration-200">
                     <i class="fa-brands fa-linkedin mr-2"></i>LinkedIn
                 </a>
             </div>
@@ -209,7 +187,7 @@
             </p>
             <p class="text-[10px] font-mono uppercase tracking-wider text-brand-teal mb-2">IEEE COMPSAC 2016</p>
             <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight text-white leading-snug">Customizing IETF RFC 6280 Geopriv for Compliance of Wi-Fi Positioning System APIs with Privacy Laws</h1>
-            <p class="mt-3 text-sm text-slate-300 leading-relaxed"><a href="https://orcid.org/0009-0006-6933-6671" class="text-white font-semibold hover:text-brand-emerald" target="_blank" rel="noopener">Saikrishna Yellanki</a>, Dale Lindskog, Pavol Zavarsky, Ron Ruhl</p>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed"><a href="https://orcid.org/0009-0006-6933-6671" class="text-white font-semibold hover:text-brand-emerald" target="_blank" rel="noopener noreferrer">Saikrishna Yellanki</a>, Dale Lindskog, Pavol Zavarsky, Ron Ruhl</p>
             <dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-sm">
                 <div class="bg-brand-card/40 border border-brand-card/80 rounded-xl px-3 py-2"><dt class="text-[10px] font-mono uppercase tracking-wider text-brand-slate">Type</dt><dd class="text-slate-200">Conference paper</dd></div>
                 <div class="bg-brand-card/40 border border-brand-card/80 rounded-xl px-3 py-2"><dt class="text-[10px] font-mono uppercase tracking-wider text-brand-slate">Published</dt><dd class="text-slate-200">June 2016</dd></div>
@@ -277,21 +255,11 @@ ER  -</pre>
         </main>
         <footer class="mt-12 pt-6 border-t border-brand-card/40 text-center text-xs text-brand-slate">
             <p class="mb-1">© 2026 Saikrishna (Sai) Yellanki &nbsp;·&nbsp; <a href="../index.html" class="text-brand-emerald hover:underline">Portfolio</a> &nbsp;·&nbsp; Independent writing &nbsp;·&nbsp; <a href="https://creativecommons.org/licenses/by/4.0/" class="text-brand-emerald hover:underline" rel="license">CC BY 4.0</a></p>
-            <p>ORCID <a href="https://orcid.org/0009-0006-6933-6671" class="text-brand-emerald hover:underline" target="_blank" rel="noopener">0009-0006-6933-6671</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/hellosai" target="_blank" rel="noopener" class="text-brand-emerald hover:underline">linkedin.com/in/hellosai</a></p>
+            <p>ORCID <a href="https://orcid.org/0009-0006-6933-6671" class="text-brand-emerald hover:underline" target="_blank" rel="noopener noreferrer">0009-0006-6933-6671</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/hellosai" target="_blank" rel="noopener noreferrer" class="text-brand-emerald hover:underline">linkedin.com/in/hellosai</a></p>
         </footer>
     </div>
 
-    <script>
-        function toggleTheme() {
-            const body = document.body;
-            const themeIcon = document.getElementById('theme-icon');
-            const themeText = document.getElementById('theme-text');
-            body.classList.toggle('light-theme');
-            const light = body.classList.contains('light-theme');
-            themeIcon.className = light ? 'fa-solid fa-moon text-indigo-600' : 'fa-solid fa-sun text-brand-teal';
-            themeText.textContent = light ? 'Dark Mode' : 'Light Mode';
-        }
-    </script>
+    <script src="../assets/theme.js"></script>
 
 </body>
 </html>

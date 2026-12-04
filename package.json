@@ -1,0 +1,11 @@
+{
+  "name": "sai-agent",
+  "private": true,
+  "description": "Build step for the site stylesheet. Published pages do not run Node.",
+  "scripts": {
+    "build:css": "tailwindcss -i assets/tailwind.src.css -o assets/site.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
