@@ -2,5 +2,21 @@
 .wrangler
 .dev.vars*
 !.dev.vars.example
-.env*
+.env
+.env.*
 !.env.example
+
+# dependencies and local tooling
+node_modules/
+
+# keys and credentials
+*.pem
+*.key
+*.pfx
+id_rsa
+id_rsa.pub
+credentials.json
+
+# local OS/editor noise
+.DS_Store
+.netlify
