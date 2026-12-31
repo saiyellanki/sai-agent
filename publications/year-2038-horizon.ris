@@ -1,0 +1,27 @@
+TY  - RPRT
+AU  - Yellanki, Saikrishna
+TI  - The Year 2038 Horizon: Pre-2038 Exposure, Supply-Chain Blind Spots, and an Enterprise Migration Roadmap
+PY  - 2026
+DA  - 2026/12/21
+DO  - 10.5281/zenodo.25471101
+PB  - Zenodo
+ET  - 1.0
+M3  - Working paper
+UR  - https://doi.org/10.5281/zenodo.25471101
+L1  - https://zenodo.org/records/25471101/files/y2038-enterprise-readiness-whitepaper.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25471100
+KW  - Year 2038 problem
+KW  - Y2038
+KW  - Enterprise Readiness
+KW  - Systems Migration
+KW  - Technology Risk
+KW  - Supply-Chain Security
+KW  - SBOM
+KW  - Post-Quantum Cryptography
+KW  - MySQL TIMESTAMP
+KW  - Embedded Systems
+KW  - Operational Technology
+KW  - PKI
+ER  - 
