@@ -1,0 +1,29 @@
+TY  - RPRT
+AU  - Yellanki, Saikrishna
+TI  - Securing AI Agents in a Post-Quantum World: A Practical Architecture, Lab, and Assurance Guide to Post-Quantum Cryptography and Agentic AI Security
+PY  - 2026
+DA  - 2026/12/20
+DO  - 10.5281/zenodo.25456772
+PB  - Zenodo
+ET  - 1.0
+M3  - Technical note
+UR  - https://doi.org/10.5281/zenodo.25456772
+L1  - https://zenodo.org/records/25456772/files/pqc-ai-agent-security.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25456771
+KW  - post-quantum cryptography
+KW  - PQC
+KW  - AI security
+KW  - agentic AI
+KW  - ML-KEM
+KW  - ML-DSA
+KW  - SLH-DSA
+KW  - Open Quantum Safe
+KW  - OWASP LLM Top 10
+KW  - MITRE ATLAS
+KW  - CBOM
+KW  - AI-BOM
+KW  - CycloneDX
+KW  - cybersecurity assurance
+ER  - 

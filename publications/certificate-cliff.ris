@@ -1,0 +1,30 @@
+TY  - RPRT
+AU  - Yellanki, Saikrishna
+TI  - The 47-Day Certificate Cliff: Enterprise Readiness for Shrinking Public TLS Lifetimes (2026–2029)
+PY  - 2026
+DA  - 2026/12/28
+DO  - 10.5281/zenodo.25721360
+PB  - Zenodo
+ET  - 1.0
+M3  - Working paper
+UR  - https://doi.org/10.5281/zenodo.25721360
+L1  - https://zenodo.org/records/25721360/files/tls47-enterprise-readiness-whitepaper.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25721358
+KW  - TLS Certificates
+KW  - 47-Day Certificates
+KW  - CA/Browser Forum
+KW  - Ballot SC-081v3
+KW  - Certificate Lifecycle Management
+KW  - ACME
+KW  - RFC 8555
+KW  - RFC 9773
+KW  - ACME Renewal Information
+KW  - Domain Control Validation
+KW  - Enterprise Readiness
+KW  - Systems Migration
+KW  - PKI
+KW  - Crypto-Agility
+KW  - Certificate Transparency
+ER  - 

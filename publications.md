@@ -7,7 +7,7 @@ Saikrishna (Sai) Yellanki, writing independently.
 - Site: [https://saiyellanki.github.io/sai-agent/](https://saiyellanki.github.io/sai-agent/)
 - HTML list: [publications.html](publications.html)
 
-The eleven Zenodo works below were published on 30 November 2026 and 3 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The title link is that version's DOI. The concept DOI is the latest or all-versions DOI.
+The seventeen Zenodo works below were published from 30 November 2026 through 31 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The title link is that version's DOI. The concept DOI is the latest or all-versions DOI.
 
 BibTeX: [publications.bib](publications.bib). RIS: [publications.ris](publications.ris).
 
@@ -57,6 +57,92 @@ Late 2026 brought a factoring record for RSA-896 using AI-assisted GPU software,
 - Zenodo record: [https://zenodo.org/records/24793498](https://zenodo.org/records/24793498)
 - Citation page: [publications/adopting-better-cryptography.html](publications/adopting-better-cryptography.html)
 - Citation: Yellanki, S. (2026). Adopting Better Cryptography: A Practical Guide for Organizations (Version v1.1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24793498
+
+### [Securing AI Agents in a Post-Quantum World: A Practical Architecture, Lab, and Assurance Guide to Post-Quantum Cryptography and Agentic AI Security](https://doi.org/10.5281/zenodo.25456772)
+
+Most enterprises still run post-quantum cryptography (PQC) migration and artificial intelligence (AI) security as separate programs.
+
+- Type: Technical note (Zenodo resource type: Technical note)
+- Zenodo version field: 1.0
+- Published: 20 December 2026
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25456772](https://doi.org/10.5281/zenodo.25456772)
+- Concept DOI (all versions): [10.5281/zenodo.25456771](https://doi.org/10.5281/zenodo.25456771)
+- PDF: [pqc-ai-agent-security.pdf](https://zenodo.org/records/25456772/files/pqc-ai-agent-security.pdf)
+- Zenodo record: [https://zenodo.org/records/25456772](https://zenodo.org/records/25456772)
+- Citation page: [publications/pqc-ai-agent-security.html](publications/pqc-ai-agent-security.html)
+- Related: [Supplement to Adopting Better Cryptography](publications/adopting-better-cryptography.html)
+- Related: [pqc-oqs-lab](https://github.com/saiyellanki/pqc-oqs-lab)
+- Related: [pqc-roadmap](https://github.com/saiyellanki/pqc-roadmap)
+- Related: [Lab operator handbook PDF](https://zenodo.org/records/25456772/files/pqc-oqs-lab-operators-handbook.pdf)
+- Related: [Audit readiness checklist PDF](https://zenodo.org/records/25456772/files/pqc-ai-agent-audit-readiness-checklist.pdf)
+- Citation: Yellanki, S. (2026). Securing AI Agents in a Post-Quantum World: A Practical Architecture, Lab, and Assurance Guide to Post-Quantum Cryptography and Agentic AI Security (Version 1.0) [Technical note]. Zenodo. https://doi.org/10.5281/zenodo.25456772
+
+### [The Year 2038 Horizon: Pre-2038 Exposure, Supply-Chain Blind Spots, and an Enterprise Migration Roadmap](https://doi.org/10.5281/zenodo.25471101)
+
+Imagine a car odometer that can never read past 99,999 miles—except instead of rolling over to zero, the next mile flips the dashboard backward by more than a century.
+
+- Type: Working paper (Zenodo resource type: Working paper)
+- Zenodo version field: 1.0
+- Published: 21 December 2026
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25471101](https://doi.org/10.5281/zenodo.25471101)
+- Concept DOI (all versions): [10.5281/zenodo.25471100](https://doi.org/10.5281/zenodo.25471100)
+- PDF: [y2038-enterprise-readiness-whitepaper.pdf](https://zenodo.org/records/25471101/files/y2038-enterprise-readiness-whitepaper.pdf)
+- Zenodo record: [https://zenodo.org/records/25471101](https://zenodo.org/records/25471101)
+- Citation page: [publications/year-2038-horizon.html](publications/year-2038-horizon.html)
+- Related: [Y2038 Readiness companion](https://y2038-readiness.pages.dev)
+- Related: [y2038-readiness repository](https://github.com/saiyellanki/y2038-readiness)
+- Citation: Yellanki, S. (2026). The Year 2038 Horizon: Pre-2038 Exposure, Supply-Chain Blind Spots, and an Enterprise Migration Roadmap (Version 1.0) [Working paper]. Zenodo. https://doi.org/10.5281/zenodo.25471101
+
+### [The 47-Day Certificate Cliff: Enterprise Readiness for Shrinking Public TLS Lifetimes (2026–2029)](https://doi.org/10.5281/zenodo.25721360)
+
+Picture an office building where every employee's keycard used to be renewed once a year at the front desk.
+
+- Type: Working paper (Zenodo resource type: Working paper)
+- Zenodo version field: 1.0
+- Published: 28 December 2026
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25721360](https://doi.org/10.5281/zenodo.25721360)
+- Concept DOI (all versions): [10.5281/zenodo.25721358](https://doi.org/10.5281/zenodo.25721358)
+- PDF: [tls47-enterprise-readiness-whitepaper.pdf](https://zenodo.org/records/25721360/files/tls47-enterprise-readiness-whitepaper.pdf)
+- Zenodo record: [https://zenodo.org/records/25721360](https://zenodo.org/records/25721360)
+- Citation page: [publications/certificate-cliff.html](publications/certificate-cliff.html)
+- Related: [TLS 47-day readiness companion](https://tls-47-readiness.pages.dev)
+- Related: [tls-47-readiness repository](https://github.com/saiyellanki/tls-47-readiness)
+- Citation: Yellanki, S. (2026). The 47-Day Certificate Cliff: Enterprise Readiness for Shrinking Public TLS Lifetimes (2026–2029) (Version 1.0) [Working paper]. Zenodo. https://doi.org/10.5281/zenodo.25721360
+
+### [The OSI Model for Cybersecurity Practitioners: Mapping Layers 1–7 to Threats, Defensive Solutions, and NIST Controls](https://doi.org/10.5281/zenodo.25828407)
+
+A practitioner-oriented guide bridging the 7-layer OSI networking model to real-world cybersecurity threats, concrete defensive solutions, NIST Cybersecurity Framework (CSF) 2.0 functions (Govern, Identify, Protect, Detect, Respond, Recover), and NIST SP 800-53 Rev. 5 control families.
+
+- Type: Preprint (Zenodo resource type: Preprint)
+- Zenodo version field: 1.0
+- Published: 31 December 2026
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25828407](https://doi.org/10.5281/zenodo.25828407)
+- Concept DOI (all versions): [10.5281/zenodo.25828406](https://doi.org/10.5281/zenodo.25828406)
+- PDF: [osi-model-cybersecurity-nist.pdf](https://zenodo.org/records/25828407/files/osi-model-cybersecurity-nist.pdf)
+- Zenodo record: [https://zenodo.org/records/25828407](https://zenodo.org/records/25828407)
+- Citation page: [publications/osi-model-cybersecurity.html](publications/osi-model-cybersecurity.html)
+- Related: [layered-defense repository](https://github.com/saiyellanki/layered-defense)
+- Citation: Yellanki, S. (2026). The OSI Model for Cybersecurity Practitioners: Mapping Layers 1–7 to Threats, Defensive Solutions, and NIST Controls (Version 1.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25828407
+
+### [The TCP/IP Model in Modern Cybersecurity & Zero Trust: Practical Layer Mapping, Cloud Defense, and NIST Alignment](https://doi.org/10.5281/zenodo.25828486)
+
+A companion guide connecting OSI vocabulary to the 4-layer TCP/IP wire architecture powering modern enterprise and cloud-native networks.
+
+- Type: Preprint (Zenodo resource type: Preprint)
+- Zenodo version field: 1.0
+- Published: 31 December 2026
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25828486](https://doi.org/10.5281/zenodo.25828486)
+- Concept DOI (all versions): [10.5281/zenodo.25828484](https://doi.org/10.5281/zenodo.25828484)
+- PDF: [tcpip-model-cybersecurity-nist.pdf](https://zenodo.org/records/25828486/files/tcpip-model-cybersecurity-nist.pdf)
+- Zenodo record: [https://zenodo.org/records/25828486](https://zenodo.org/records/25828486)
+- Citation page: [publications/tcpip-model-cybersecurity.html](publications/tcpip-model-cybersecurity.html)
+- Related: [layered-defense repository](https://github.com/saiyellanki/layered-defense)
+- Citation: Yellanki, S. (2026). The TCP/IP Model in Modern Cybersecurity & Zero Trust: Practical Layer Mapping, Cloud Defense, and NIST Alignment (Version 1.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25828486
 
 ## AI Security, Governance & Privacy
 
@@ -136,6 +222,21 @@ Students and new graduates entering IT hear two stories: AI will wipe out entry-
 - Zenodo record: [https://zenodo.org/records/24699032](https://zenodo.org/records/24699032)
 - Citation page: [publications/it-roles.html](publications/it-roles.html)
 - Citation: Yellanki, S. (2026). IT Roles of the Near Future: How Traditional Tech Careers Are Changing in the AI Era, and How Students and New Grads Can Stand Out and Get Hired (Version v1.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24699032
+
+### [Choosing a Cybersecurity Degree in the US and Canada: A Practical Handbook for High School and Degree Graduates](https://doi.org/10.5281/zenodo.25828672)
+
+A practical, research-backed handbook helping both high school graduates (choosing a bachelor's degree) and degree graduates (evaluating a master's, non-CS bridge path, or career pivot) select cybersecurity programs across the United States and Canada.
+
+- Type: Preprint (Zenodo resource type: Preprint)
+- Zenodo version field: 1.0
+- Published: 31 December 2026
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25828672](https://doi.org/10.5281/zenodo.25828672)
+- Concept DOI (all versions): [10.5281/zenodo.25828671](https://doi.org/10.5281/zenodo.25828671)
+- PDF: [cybersecurity-degree-handbook-us-canada.pdf](https://zenodo.org/records/25828672/files/cybersecurity-degree-handbook-us-canada.pdf)
+- Zenodo record: [https://zenodo.org/records/25828672](https://zenodo.org/records/25828672)
+- Citation page: [publications/cybersecurity-degree-handbook.html](publications/cybersecurity-degree-handbook.html)
+- Citation: Yellanki, S. (2026). Choosing a Cybersecurity Degree in the US and Canada: A Practical Handbook for High School and Degree Graduates (Version 1.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25828672
 
 ### [How to Leverage Privacy-Focused Tools to Protect Yourself: A Plain-Language White Paper and Tiered Toolkit for Everyday Internet Users](https://doi.org/10.5281/zenodo.24698803)
 
