@@ -8,15 +8,306 @@ Saikrishna (Sai) Yellanki, writing independently.
 - OpenAlex: [https://openalex.org/A5072434979](https://openalex.org/A5072434979)
 - ResearchGate: [https://www.researchgate.net/profile/Sai-Yellanki](https://www.researchgate.net/profile/Sai-Yellanki)
 - Semantic Scholar: [https://www.semanticscholar.org/author/Saikrishna-Yellanki/108089180](https://www.semanticscholar.org/author/Saikrishna-Yellanki/108089180)
+- Google Scholar: [https://scholar.google.com/citations?hl=en&user=30XIseMAAAAJ](https://scholar.google.com/citations?hl=en&user=30XIseMAAAAJ)
 - GitHub: [https://github.com/saiyellanki](https://github.com/saiyellanki)
 - LinkedIn: [https://www.linkedin.com/in/hellosai](https://www.linkedin.com/in/hellosai)
 - Site: [https://saiyellanki.github.io/sai-agent/](https://saiyellanki.github.io/sai-agent/)
 - HTML list: [publications.html](publications.html)
 
-The seventeen Zenodo works below were published from 30 November 2026 through 31 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The title link is that version's DOI. The concept DOI is the latest or all-versions DOI.
+The thirty-four Zenodo works below were published from 30 November 2026 through 2 January 2027 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Together with the IEEE COMPSAC 2016 paper, the archive lists 35 publications. The title link is that version's DOI. The concept DOI is the latest or all-versions DOI.
 
 BibTeX: [publications.bib](publications.bib). RIS: [publications.ris](publications.ris).
 
+## CMMI Level 5 Enterprise Information Security Programs
+
+### [The Enterprise Information Security Program Operating Model: A CMMI Level 5 Blueprint for Deputy CISOs, Program Managers, and Assurance Teams](https://doi.org/10.5281/zenodo.25905978)
+
+Volume 0 of the 17-paper CMMI Level 5 Enterprise Information Security Programs series.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25905978](https://doi.org/10.5281/zenodo.25905978)
+- Concept DOI (all versions): [10.5281/zenodo.25905977](https://doi.org/10.5281/zenodo.25905977)
+- PDF: [vol00-operating-model.pdf](https://zenodo.org/records/25905978/files/vol00-operating-model.pdf)
+- Zenodo record: [https://zenodo.org/records/25905978](https://zenodo.org/records/25905978)
+- Citation page: [publications/infosec-operating-model.html](publications/infosec-operating-model.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). The Enterprise Information Security Program Operating Model: A CMMI Level 5 Blueprint for Deputy CISOs, Program Managers, and Assurance Teams (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25905978
+
+### [Identity and Access Management at CMMI Level 5: D-CISO Operating Blueprint, Non-Human Identity Governance, and Auditor Workbook](https://doi.org/10.5281/zenodo.25906025)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Identity and Access Management (IAM) written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25906025](https://doi.org/10.5281/zenodo.25906025)
+- Concept DOI (all versions): [10.5281/zenodo.25906024](https://doi.org/10.5281/zenodo.25906024)
+- PDF: [p01-iam.pdf](https://zenodo.org/records/25906025/files/p01-iam.pdf)
+- Zenodo record: [https://zenodo.org/records/25906025](https://zenodo.org/records/25906025)
+- Citation page: [publications/iam-cmmi-l5.html](publications/iam-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Identity and Access Management at CMMI Level 5: D-CISO Operating Blueprint, Non-Human Identity Governance, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25906025
+
+### [Data Protection and Cryptography at CMMI Level 5: D-CISO Operating Blueprint, Privacy Engineering, and Auditor Workbook](https://doi.org/10.5281/zenodo.25906048)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Data Protection and Cryptography written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25906048](https://doi.org/10.5281/zenodo.25906048)
+- Concept DOI (all versions): [10.5281/zenodo.25906047](https://doi.org/10.5281/zenodo.25906047)
+- PDF: [p02-data-protection.pdf](https://zenodo.org/records/25906048/files/p02-data-protection.pdf)
+- Zenodo record: [https://zenodo.org/records/25906048](https://zenodo.org/records/25906048)
+- Citation page: [publications/data-protection-cmmi-l5.html](publications/data-protection-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Data Protection and Cryptography at CMMI Level 5: D-CISO Operating Blueprint, Privacy Engineering, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25906048
+
+### [Network Security and Zero Trust Architecture at CMMI Level 5: D-CISO Operating Blueprint, Microsegmentation, and Auditor Workbook](https://doi.org/10.5281/zenodo.25906067)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Network Security and Zero Trust Architecture written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25906067](https://doi.org/10.5281/zenodo.25906067)
+- Concept DOI (all versions): [10.5281/zenodo.25906066](https://doi.org/10.5281/zenodo.25906066)
+- PDF: [p03-network-security.pdf](https://zenodo.org/records/25906067/files/p03-network-security.pdf)
+- Zenodo record: [https://zenodo.org/records/25906067](https://zenodo.org/records/25906067)
+- Citation page: [publications/network-security-cmmi-l5.html](publications/network-security-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Network Security and Zero Trust Architecture at CMMI Level 5: D-CISO Operating Blueprint, Microsegmentation, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25906067
+
+### [Cloud Security at CMMI Level 5: D-CISO Operating Blueprint, Multi-Cloud CNAPP Governance, and Auditor Workbook](https://doi.org/10.5281/zenodo.25906087)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Multi-Cloud Security and CNAPP Governance written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25906087](https://doi.org/10.5281/zenodo.25906087)
+- Concept DOI (all versions): [10.5281/zenodo.25906086](https://doi.org/10.5281/zenodo.25906086)
+- PDF: [p04-cloud-security.pdf](https://zenodo.org/records/25906087/files/p04-cloud-security.pdf)
+- Zenodo record: [https://zenodo.org/records/25906087](https://zenodo.org/records/25906087)
+- Citation page: [publications/cloud-security-cmmi-l5.html](publications/cloud-security-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Cloud Security at CMMI Level 5: D-CISO Operating Blueprint, Multi-Cloud CNAPP Governance, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25906087
+
+### [Application Security and Secure SDLC at CMMI Level 5: D-CISO Operating Blueprint, DevSecOps & API Defense, and Auditor Workbook](https://doi.org/10.5281/zenodo.25906124)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Application Security and Secure SDLC written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25906124](https://doi.org/10.5281/zenodo.25906124)
+- Concept DOI (all versions): [10.5281/zenodo.25906123](https://doi.org/10.5281/zenodo.25906123)
+- PDF: [p05-appsec-sdlc.pdf](https://zenodo.org/records/25906124/files/p05-appsec-sdlc.pdf)
+- Zenodo record: [https://zenodo.org/records/25906124](https://zenodo.org/records/25906124)
+- Citation page: [publications/application-security-cmmi-l5.html](publications/application-security-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Application Security and Secure SDLC at CMMI Level 5: D-CISO Operating Blueprint, DevSecOps & API Defense, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25906124
+
+### [Endpoint and Infrastructure Security at CMMI Level 5: D-CISO Operating Blueprint, EDR/XDR & Hardening, and Auditor Workbook](https://doi.org/10.5281/zenodo.25906167)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Endpoint and Infrastructure Security written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25906167](https://doi.org/10.5281/zenodo.25906167)
+- Concept DOI (all versions): [10.5281/zenodo.25906166](https://doi.org/10.5281/zenodo.25906166)
+- PDF: [p06-endpoint-infrastructure.pdf](https://zenodo.org/records/25906167/files/p06-endpoint-infrastructure.pdf)
+- Zenodo record: [https://zenodo.org/records/25906167](https://zenodo.org/records/25906167)
+- Citation page: [publications/endpoint-security-cmmi-l5.html](publications/endpoint-security-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Endpoint and Infrastructure Security at CMMI Level 5: D-CISO Operating Blueprint, EDR/XDR & Hardening, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25906167
+
+### [Vulnerability Management and Continuous Threat Exposure Management (CTEM) at CMMI Level 5: D-CISO Operating Blueprint and Auditor Workbook](https://doi.org/10.5281/zenodo.25906187)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Vulnerability Management and Continuous Threat Exposure Management (CTEM) written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25906187](https://doi.org/10.5281/zenodo.25906187)
+- Concept DOI (all versions): [10.5281/zenodo.25906186](https://doi.org/10.5281/zenodo.25906186)
+- PDF: [p07-vuln-ctem.pdf](https://zenodo.org/records/25906187/files/p07-vuln-ctem.pdf)
+- Zenodo record: [https://zenodo.org/records/25906187](https://zenodo.org/records/25906187)
+- Citation page: [publications/vulnerability-management-cmmi-l5.html](publications/vulnerability-management-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Vulnerability Management and Continuous Threat Exposure Management (CTEM) at CMMI Level 5: D-CISO Operating Blueprint and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25906187
+
+### [Cyber Threat Intelligence (CTI) at CMMI Level 5: D-CISO Operating Blueprint, Intelligence-Driven Defense, and Auditor Workbook](https://doi.org/10.5281/zenodo.25906207)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Cyber Threat Intelligence (CTI) written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25906207](https://doi.org/10.5281/zenodo.25906207)
+- Concept DOI (all versions): [10.5281/zenodo.25906206](https://doi.org/10.5281/zenodo.25906206)
+- PDF: [p08-cti.pdf](https://zenodo.org/records/25906207/files/p08-cti.pdf)
+- Zenodo record: [https://zenodo.org/records/25906207](https://zenodo.org/records/25906207)
+- Citation page: [publications/threat-intelligence-cmmi-l5.html](publications/threat-intelligence-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Cyber Threat Intelligence (CTI) at CMMI Level 5: D-CISO Operating Blueprint, Intelligence-Driven Defense, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25906207
+
+### [Security Operations Center (SOC) at CMMI Level 5: D-CISO Operating Blueprint, Detection Engineering & Autonomous Triage, and Auditor Workbook](https://doi.org/10.5281/zenodo.25905898)
+
+A CMMI Level 5 (Optimizing) operating blueprint for an enterprise Security Operations Center (SOC) written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25905898](https://doi.org/10.5281/zenodo.25905898)
+- Concept DOI (all versions): [10.5281/zenodo.25905897](https://doi.org/10.5281/zenodo.25905897)
+- PDF: [p09-soc.pdf](https://zenodo.org/records/25905898/files/p09-soc.pdf)
+- Zenodo record: [https://zenodo.org/records/25905898](https://zenodo.org/records/25905898)
+- Citation page: [publications/soc-cmmi-l5.html](publications/soc-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Security Operations Center (SOC) at CMMI Level 5: D-CISO Operating Blueprint, Detection Engineering & Autonomous Triage, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25905898
+
+### [Cyber Incident Response and Digital Forensics (DFIR) at CMMI Level 5: D-CISO Operating Blueprint, Regulatory Breach Clocks, and Auditor Workbook](https://doi.org/10.5281/zenodo.25905935)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Cyber Incident Response and Digital Forensics (DFIR) written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25905935](https://doi.org/10.5281/zenodo.25905935)
+- Concept DOI (all versions): [10.5281/zenodo.25905934](https://doi.org/10.5281/zenodo.25905934)
+- PDF: [p10-incident-response-dfir.pdf](https://zenodo.org/records/25905935/files/p10-incident-response-dfir.pdf)
+- Zenodo record: [https://zenodo.org/records/25905935](https://zenodo.org/records/25905935)
+- Citation page: [publications/incident-response-cmmi-l5.html](publications/incident-response-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Cyber Incident Response and Digital Forensics (DFIR) at CMMI Level 5: D-CISO Operating Blueprint, Regulatory Breach Clocks, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25905935
+
+### [Cyber Threat Emulation, Red Teaming, and Purple Teaming at CMMI Level 5: D-CISO Operating Blueprint, Continuous Control Validation, and Auditor Workbook](https://doi.org/10.5281/zenodo.25905952)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Cyber Threat Emulation, Red Teaming, and Purple Teaming written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25905952](https://doi.org/10.5281/zenodo.25905952)
+- Concept DOI (all versions): [10.5281/zenodo.25905951](https://doi.org/10.5281/zenodo.25905951)
+- PDF: [p11-threat-emulation-red-team.pdf](https://zenodo.org/records/25905952/files/p11-threat-emulation-red-team.pdf)
+- Zenodo record: [https://zenodo.org/records/25905952](https://zenodo.org/records/25905952)
+- Citation page: [publications/threat-emulation-cmmi-l5.html](publications/threat-emulation-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Cyber Threat Emulation, Red Teaming, and Purple Teaming at CMMI Level 5: D-CISO Operating Blueprint, Continuous Control Validation, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25905952
+
+### [Cyber Resilience, Business Continuity, and Disaster Recovery (BCDR) at CMMI Level 5: D-CISO Operating Blueprint, Immutable Recovery, and Auditor Workbook](https://doi.org/10.5281/zenodo.25905955)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Cyber Resilience, Business Continuity, and Disaster Recovery (BCDR) written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25905955](https://doi.org/10.5281/zenodo.25905955)
+- Concept DOI (all versions): [10.5281/zenodo.25905954](https://doi.org/10.5281/zenodo.25905954)
+- PDF: [p12-bcdr-cyber-resilience.pdf](https://zenodo.org/records/25905955/files/p12-bcdr-cyber-resilience.pdf)
+- Zenodo record: [https://zenodo.org/records/25905955](https://zenodo.org/records/25905955)
+- Citation page: [publications/bcdr-cmmi-l5.html](publications/bcdr-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Cyber Resilience, Business Continuity, and Disaster Recovery (BCDR) at CMMI Level 5: D-CISO Operating Blueprint, Immutable Recovery, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25905955
+
+### [Cybersecurity Risk Management and Governance (GRC) at CMMI Level 5: D-CISO Operating Blueprint, Quantified Risk & 3LoD Assurance, and Auditor Workbook](https://doi.org/10.5281/zenodo.25906278)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Cybersecurity Risk Management and Governance (GRC) written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25906278](https://doi.org/10.5281/zenodo.25906278)
+- Concept DOI (all versions): [10.5281/zenodo.25906277](https://doi.org/10.5281/zenodo.25906277)
+- PDF: [p13-cyber-risk-grc.pdf](https://zenodo.org/records/25906278/files/p13-cyber-risk-grc.pdf)
+- Zenodo record: [https://zenodo.org/records/25906278](https://zenodo.org/records/25906278)
+- Citation page: [publications/grc-cmmi-l5.html](publications/grc-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Cybersecurity Risk Management and Governance (GRC) at CMMI Level 5: D-CISO Operating Blueprint, Quantified Risk & 3LoD Assurance, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25906278
+
+### [Security Awareness, Culture, and Human Risk Management at CMMI Level 5: D-CISO Operating Blueprint, Behavioral Telemetry, and Auditor Workbook](https://doi.org/10.5281/zenodo.25906353)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Security Awareness, Culture, and Human Risk Management written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25906353](https://doi.org/10.5281/zenodo.25906353)
+- Concept DOI (all versions): [10.5281/zenodo.25906352](https://doi.org/10.5281/zenodo.25906352)
+- PDF: [p14-security-awareness-culture.pdf](https://zenodo.org/records/25906353/files/p14-security-awareness-culture.pdf)
+- Zenodo record: [https://zenodo.org/records/25906353](https://zenodo.org/records/25906353)
+- Citation page: [publications/security-awareness-cmmi-l5.html](publications/security-awareness-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Security Awareness, Culture, and Human Risk Management at CMMI Level 5: D-CISO Operating Blueprint, Behavioral Telemetry, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25906353
+
+### [Third-Party Cyber Risk Management (TPRM) and Supply Chain Security at CMMI Level 5: D-CISO Operating Blueprint, Continuous Vendor Assurance, and Auditor Workbook](https://doi.org/10.5281/zenodo.25906381)
+
+A CMMI Level 5 (Optimizing) operating blueprint for Third-Party Cyber Risk Management (TPRM) and Supply Chain Security written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25906381](https://doi.org/10.5281/zenodo.25906381)
+- Concept DOI (all versions): [10.5281/zenodo.25906380](https://doi.org/10.5281/zenodo.25906380)
+- PDF: [p15-tprm-supply-chain.pdf](https://zenodo.org/records/25906381/files/p15-tprm-supply-chain.pdf)
+- Zenodo record: [https://zenodo.org/records/25906381](https://zenodo.org/records/25906381)
+- Citation page: [publications/tprm-cmmi-l5.html](publications/tprm-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). Third-Party Cyber Risk Management (TPRM) and Supply Chain Security at CMMI Level 5: D-CISO Operating Blueprint, Continuous Vendor Assurance, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25906381
+
+### [AI Security and Governance Program at CMMI Level 5: D-CISO Operating Blueprint, NIST AI RMF & Agentic AI Controls, and Auditor Workbook](https://doi.org/10.5281/zenodo.25906401)
+
+A CMMI Level 5 (Optimizing) operating blueprint for an enterprise AI Security and Governance Program written from a Deputy CISO and Program Manager perspective, paired with a complete Auditor Workbook supplement.
+
+- Type: Report (Zenodo resource type: Report)
+- Zenodo version field: 1.0
+- Published: 2 January 2027
+- Author: Yellanki, Saikrishna. Affiliation: Independent
+- Version 1.0 DOI: [10.5281/zenodo.25906401](https://doi.org/10.5281/zenodo.25906401)
+- Concept DOI (all versions): [10.5281/zenodo.25906400](https://doi.org/10.5281/zenodo.25906400)
+- PDF: [p16-ai-security-governance.pdf](https://zenodo.org/records/25906401/files/p16-ai-security-governance.pdf)
+- Zenodo record: [https://zenodo.org/records/25906401](https://zenodo.org/records/25906401)
+- Citation page: [publications/ai-security-cmmi-l5.html](publications/ai-security-cmmi-l5.html)
+- Related: [infosec-program-blueprints repository](https://github.com/saiyellanki/infosec-program-blueprints)
+- Related: [InfoSec Program Blueprints companion app](https://saiyellanki.github.io/infosec-program-blueprints/)
+- Citation: Yellanki, S. (2027). AI Security and Governance Program at CMMI Level 5: D-CISO Operating Blueprint, NIST AI RMF & Agentic AI Controls, and Auditor Workbook (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25906401
 ## Enterprise Cybersecurity & Regulatory Compliance
 
 ### [Cybersecurity Control: Every InfoSec Domain Mapped to NIST CSF 2.0](https://doi.org/10.5281/zenodo.24702340)
