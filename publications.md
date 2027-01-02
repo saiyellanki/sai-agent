@@ -2,8 +2,14 @@
 
 Saikrishna (Sai) Yellanki, writing independently.
 
+- Affiliation: Independent
 - ORCID: [https://orcid.org/0009-0006-6933-6671](https://orcid.org/0009-0006-6933-6671)
-- LinkedIn: [https://linkedin.com/in/hellosai](https://linkedin.com/in/hellosai)
+- Zenodo: [ORCID-linked works](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A0009-0006-6933-6671)
+- OpenAlex: [https://openalex.org/A5072434979](https://openalex.org/A5072434979)
+- ResearchGate: [https://www.researchgate.net/profile/Sai-Yellanki](https://www.researchgate.net/profile/Sai-Yellanki)
+- Semantic Scholar: [https://www.semanticscholar.org/author/Saikrishna-Yellanki/108089180](https://www.semanticscholar.org/author/Saikrishna-Yellanki/108089180)
+- GitHub: [https://github.com/saiyellanki](https://github.com/saiyellanki)
+- LinkedIn: [https://www.linkedin.com/in/hellosai](https://www.linkedin.com/in/hellosai)
 - Site: [https://saiyellanki.github.io/sai-agent/](https://saiyellanki.github.io/sai-agent/)
 - HTML list: [publications.html](publications.html)
 

@@ -1,0 +1,67 @@
+/* Executive navy polish for verified profiles and companion tools.
+   Palette harmony with companion apps: #1F3A5F. */
+
+.profile-badge,
+.companion-card {
+  border-color: rgba(31, 58, 95, 0.55);
+}
+
+.profile-badge {
+  background: rgba(31, 58, 95, 0.28);
+}
+
+.profile-badge:hover {
+  background: rgba(31, 58, 95, 0.48);
+  border-color: rgba(148, 180, 220, 0.55);
+}
+
+.companion-card {
+  background: linear-gradient(180deg, rgba(31, 58, 95, 0.28), rgba(15, 23, 42, 0.35));
+}
+
+.companion-card:hover {
+  border-color: rgba(16, 185, 129, 0.45);
+}
+
+.navy-rule {
+  border-color: rgba(31, 58, 95, 0.7);
+}
+
+body.light-theme .profile-badge {
+  background: #EEF3F8;
+  border-color: #1F3A5F;
+  color: #1F3A5F !important;
+}
+
+body.light-theme .profile-badge:hover {
+  background: #E2EAF3;
+}
+
+body.light-theme .companion-card {
+  background: #F4F7FB;
+  border-color: #1F3A5F;
+}
+
+body.light-theme .navy-rule {
+  border-color: #1F3A5F;
+}
+
+body.light-theme .text-navy-soft {
+  color: #1F3A5F !important;
+}
+
+body.light-theme .text-brand-teal,
+body.light-theme footer a,
+body.light-theme .companion-card .text-brand-emerald {
+  color: #0F4C5C !important;
+}
+
+body.light-theme .text-brand-emerald {
+  color: #047857 !important;
+}
+
+body.light-theme .companion-card h3,
+body.light-theme #verified-profiles h2,
+body.light-theme #companion-tools h2 {
+  color: #1F3A5F !important;
+}

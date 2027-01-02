@@ -38,14 +38,58 @@
         "Saikrishna Yellanki"
       ],
       "url": "https://saiyellanki.github.io/sai-agent/",
-      "sameAs": [
-        "https://orcid.org/0009-0006-6933-6671",
-        "https://linkedin.com/in/hellosai"
-      ],
+      "jobTitle": "Cybersecurity and AI Risk Architect",
       "affiliation": {
         "@type": "Organization",
         "name": "Independent"
-      }
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "https://orcid.org/0009-0006-6933-6671"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Concordia University of Edmonton"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "CISA",
+          "credentialCategory": "certification"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "ISO/IEC 27001 Lead Auditor",
+          "credentialCategory": "certification"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "MSc in Information Systems Security Management",
+          "credentialCategory": "degree",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Concordia University of Edmonton"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "AI Risk & Governance",
+        "Cybersecurity Risk Assurance",
+        "Post-Quantum Cryptography",
+        "NIST CSF 2.0",
+        "Zero Trust Architecture",
+        "Privacy by Design"
+      ],
+      "sameAs": [
+        "https://orcid.org/0009-0006-6933-6671",
+        "https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A0009-0006-6933-6671",
+        "https://openalex.org/A5072434979",
+        "https://www.researchgate.net/profile/Sai-Yellanki",
+        "https://www.semanticscholar.org/author/Saikrishna-Yellanki/108089180",
+        "https://github.com/saiyellanki",
+        "https://www.linkedin.com/in/hellosai"
+      ]
     },
     {
       "@type": "CollectionPage",
@@ -58,7 +102,7 @@
         "@id": "https://saiyellanki.github.io/sai-agent/#sai-yellanki"
       },
       "inLanguage": "en",
-      "dateModified": "2026-12-31"
+      "dateModified": "2027-01-02"
     },
     {
       "@type": "ItemList",
@@ -406,7 +450,7 @@
           "@type": "ListItem",
           "position": 15,
           "item": {
-            "@type": "Report",
+            "@type": "ScholarlyArticle",
             "@id": "https://saiyellanki.github.io/sai-agent/publications/privacy-tools.html#work",
             "headline": "How to Leverage Privacy-Focused Tools to Protect Yourself: A Plain-Language White Paper and Tiered Toolkit for Everyday Internet Users",
             "name": "How to Leverage Privacy-Focused Tools to Protect Yourself: A Plain-Language White Paper and Tiered Toolkit for Everyday Internet Users",
@@ -501,6 +545,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/site.css">
+    <link rel="stylesheet" href="assets/discoverability.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous">
     <style>
         body {
@@ -544,7 +589,7 @@
                         <i id="theme-icon" class="fa-solid fa-sun text-brand-teal"></i> <span id="theme-text">Light Mode</span>
                     </button>
                 </div>
-                <p class="text-sm md:text-base text-brand-slate mt-1">Independent research and practitioner writing</p>
+                <p class="text-sm md:text-base text-brand-slate mt-1">Affiliation: Independent · CISA · ISO/IEC 27001 Lead Auditor · MSc InfoSec — Concordia University of Edmonton</p>
             </div>
             <div class="flex flex-wrap gap-3 w-full md:w-auto">
                 <a href="index.html" class="flex-1 md:flex-initial text-center px-4 py-2 bg-brand-card hover:bg-slate-800 text-slate-200 text-sm font-medium rounded-lg transition duration-200 border border-slate-700/50">
@@ -556,7 +601,7 @@
                 <a href="https://orcid.org/0009-0006-6933-6671" target="_blank" rel="noopener noreferrer" class="flex-1 md:flex-initial text-center px-4 py-2 bg-brand-card hover:bg-slate-800 text-slate-200 text-sm font-medium rounded-lg transition duration-200 border border-slate-700/50">
                     <i class="fa-brands fa-orcid mr-2 text-brand-emerald"></i>ORCID
                 </a>
-                <a href="https://linkedin.com/in/hellosai" target="_blank" rel="noopener noreferrer" class="flex-1 md:flex-initial text-center px-4 py-2 bg-brand-emerald hover:bg-brand-emerald/90 text-brand-black text-sm font-bold rounded-lg transition duration-200">
+                <a href="https://www.linkedin.com/in/hellosai" target="_blank" rel="noopener noreferrer" class="flex-1 md:flex-initial text-center px-4 py-2 bg-brand-emerald hover:bg-brand-emerald/90 text-brand-black text-sm font-bold rounded-lg transition duration-200">
                     <i class="fa-brands fa-linkedin mr-2"></i>LinkedIn
                 </a>
             </div>
@@ -578,6 +623,41 @@
                 &nbsp;·&nbsp;
                 <a class="text-brand-emerald hover:underline" href="publications.md">publications.md</a>
             </p>
+            <section id="verified-profiles" class="mt-6 bg-brand-card/40 rounded-xl p-5 border border-brand-card/80 navy-rule">
+                <h2 class="text-xs font-bold uppercase tracking-wider text-brand-teal">Verified Scholarly &amp; Author Profiles</h2>
+                <p class="text-xs text-brand-slate mt-1 mb-3">ORCID 0009-0006-6933-6671 · 18 public works · 17 open-access Zenodo papers with DOIs · 18 OpenAlex-indexed works.</p>
+                <div class="flex flex-wrap gap-2">
+                    <a class="profile-badge inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 border" href="https://orcid.org/0009-0006-6933-6671" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-orcid text-brand-emerald"></i>ORCID</a>
+                    <a class="profile-badge inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 border" href="https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A0009-0006-6933-6671" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-box-archive text-brand-teal"></i>Zenodo</a>
+                    <a class="profile-badge inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 border" href="https://openalex.org/A5072434979" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-book-open text-brand-teal"></i>OpenAlex</a>
+                    <a class="profile-badge inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 border" href="https://www.researchgate.net/profile/Sai-Yellanki" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-researchgate text-brand-teal"></i>ResearchGate</a>
+                    <a class="profile-badge inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 border" href="https://www.semanticscholar.org/author/Saikrishna-Yellanki/108089180" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-graduation-cap text-brand-teal"></i>Semantic Scholar</a>
+                    <a class="profile-badge inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 border" href="https://github.com/saiyellanki" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i>GitHub</a>
+                    <a class="profile-badge inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 border" href="https://www.linkedin.com/in/hellosai" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin text-brand-teal"></i>LinkedIn</a>
+                </div>
+            </section>
+            <section id="companion-tools" class="mt-4 bg-brand-card/40 rounded-xl p-5 border border-brand-card/80 navy-rule">
+                <h2 class="text-xs font-bold uppercase tracking-wider text-brand-teal mb-1">Open-Source Companion Tools &amp; Repositories</h2>
+                <p class="text-xs text-brand-slate mb-4">Practitioner tools that accompany the independent research archive.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <a class="companion-card block rounded-xl p-4 border transition" href="https://github.com/saiyellanki/layered-defense" target="_blank" rel="noopener noreferrer">
+                        <h3 class="text-sm font-bold text-white">Layered Defense</h3>
+                        <p class="text-xs text-slate-300 mt-1 leading-relaxed">OSI and TCP/IP NIST explorer for layered defensive mapping.</p>
+                    </a>
+                    <a class="companion-card block rounded-xl p-4 border transition" href="https://github.com/saiyellanki/y2038-readiness" target="_blank" rel="noopener noreferrer">
+                        <h3 class="text-sm font-bold text-white">Y2038 Readiness &amp; Horizon Explorer</h3>
+                        <p class="text-xs text-slate-300 mt-1 leading-relaxed">Enterprise Year 2038 exposure and migration companion.</p>
+                    </a>
+                    <a class="companion-card block rounded-xl p-4 border transition" href="https://github.com/saiyellanki/AI-RMF-Audit-CLI-and-WebUI" target="_blank" rel="noopener noreferrer">
+                        <h3 class="text-sm font-bold text-white">AI RMF Audit CLI &amp; WebUI</h3>
+                        <p class="text-xs text-slate-300 mt-1 leading-relaxed">Audit workflow for NIST AI RMF mapping and evidence capture.</p>
+                    </a>
+                    <a class="companion-card block rounded-xl p-4 border transition" href="https://github.com/saiyellanki/Research-publications" target="_blank" rel="noopener noreferrer">
+                        <h3 class="text-sm font-bold text-white">Research Publications Catalog</h3>
+                        <p class="text-xs text-slate-300 mt-1 leading-relaxed">Source catalog for the independent research papers and citation files.</p>
+                    </a>
+                </div>
+            </section>
 <h2 class="text-lg font-extrabold text-white mt-8 mb-3">Enterprise Cybersecurity &amp; Regulatory Compliance</h2>
 
             <article class="bg-brand-card/40 rounded-xl p-5 border border-brand-card/80 mb-3">
@@ -922,9 +1002,9 @@
             </article>
 
         </main>
-        <footer class="mt-12 pt-6 border-t border-brand-card/40 text-center text-xs text-brand-slate">
-            <p class="mb-1">© 2026 Saikrishna (Sai) Yellanki &nbsp;·&nbsp; <a href="index.html" class="text-brand-emerald hover:underline">Portfolio</a> &nbsp;·&nbsp; Independent writing &nbsp;·&nbsp; <a href="https://creativecommons.org/licenses/by/4.0/" class="text-brand-emerald hover:underline" rel="license">CC BY 4.0</a></p>
-            <p>ORCID <a href="https://orcid.org/0009-0006-6933-6671" class="text-brand-emerald hover:underline" target="_blank" rel="noopener noreferrer">0009-0006-6933-6671</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/hellosai" target="_blank" rel="noopener noreferrer" class="text-brand-emerald hover:underline">linkedin.com/in/hellosai</a></p>
+        <footer class="mt-12 pt-6 border-t border-brand-card/40 text-center text-xs text-brand-slate navy-rule">
+            <p class="mb-1">© 2026 Saikrishna (Sai) Yellanki &nbsp;·&nbsp; Affiliation: Independent &nbsp;·&nbsp; <a href="index.html" class="text-brand-emerald hover:underline">Portfolio</a> &nbsp;·&nbsp; Independent writing &nbsp;·&nbsp; <a href="https://creativecommons.org/licenses/by/4.0/" class="text-brand-emerald hover:underline" rel="license">CC BY 4.0</a></p>
+            <p class="leading-relaxed">ORCID <a href="https://orcid.org/0009-0006-6933-6671" class="text-brand-emerald hover:underline" target="_blank" rel="noopener noreferrer">0009-0006-6933-6671</a> &nbsp;·&nbsp; <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A0009-0006-6933-6671" class="text-brand-emerald hover:underline" target="_blank" rel="noopener noreferrer">Zenodo</a> &nbsp;·&nbsp; <a href="https://openalex.org/A5072434979" class="text-brand-emerald hover:underline" target="_blank" rel="noopener noreferrer">OpenAlex</a> &nbsp;·&nbsp; <a href="https://www.researchgate.net/profile/Sai-Yellanki" class="text-brand-emerald hover:underline" target="_blank" rel="noopener noreferrer">ResearchGate</a> &nbsp;·&nbsp; <a href="https://www.semanticscholar.org/author/Saikrishna-Yellanki/108089180" class="text-brand-emerald hover:underline" target="_blank" rel="noopener noreferrer">Semantic Scholar</a> &nbsp;·&nbsp; <a href="https://github.com/saiyellanki" class="text-brand-emerald hover:underline" target="_blank" rel="noopener noreferrer">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/hellosai" target="_blank" rel="noopener noreferrer" class="text-brand-emerald hover:underline">LinkedIn</a></p>
         </footer>
     </div>
 
