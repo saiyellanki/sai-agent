@@ -426,6 +426,445 @@ KW  - home lab
 KW  - cybersecurity certifications
 KW  - workforce readiness
 ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - The Enterprise Information Security Program Operating Model: A CMMI Level 5 Blueprint for Deputy CISOs, Program Managers, and Assurance Teams
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25905978
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25905978
+L1  - https://zenodo.org/records/25905978/files/vol00-operating-model.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25905977
+KW  - Information Security Program
+KW  - Operating Model
+KW  - CMMI Level 5
+KW  - Deputy CISO
+KW  - Three Lines Model
+KW  - Security Governance
+KW  - Auditor Workbook
+KW  - Control Library
+KW  - KPI
+KW  - KRI
+KW  - Regulatory Crosswalk
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Identity and Access Management at CMMI Level 5: D-CISO Operating Blueprint, Non-Human Identity Governance, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25906025
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25906025
+L1  - https://zenodo.org/records/25906025/files/p01-iam.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25906024
+KW  - Identity and Access Management
+KW  - IAM
+KW  - Privileged Access Management
+KW  - Non-Human Identity
+KW  - Agentic Identity
+KW  - Identity Governance
+KW  - Phishing-Resistant MFA
+KW  - Zero Trust
+KW  - CMMI Level 5
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Data Protection and Cryptography at CMMI Level 5: D-CISO Operating Blueprint, Privacy Engineering, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25906048
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25906048
+L1  - https://zenodo.org/records/25906048/files/p02-data-protection.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25906047
+KW  - Data Protection
+KW  - Cryptography
+KW  - Key Management
+KW  - Data Loss Prevention
+KW  - Data Classification
+KW  - Privacy Engineering
+KW  - Post-Quantum Cryptography
+KW  - Crypto-Agility
+KW  - CMMI Level 5
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Network Security and Zero Trust Architecture at CMMI Level 5: D-CISO Operating Blueprint, Microsegmentation, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25906067
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25906067
+L1  - https://zenodo.org/records/25906067/files/p03-network-security.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25906066
+KW  - Network Security
+KW  - Zero Trust Architecture
+KW  - Microsegmentation
+KW  - Firewall Governance
+KW  - Zero Trust Network Access
+KW  - Network Detection and Response
+KW  - IT/OT Segmentation
+KW  - CMMI Level 5
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Cloud Security at CMMI Level 5: D-CISO Operating Blueprint, Multi-Cloud CNAPP Governance, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25906087
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25906087
+L1  - https://zenodo.org/records/25906087/files/p04-cloud-security.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25906086
+KW  - Cloud Security
+KW  - CNAPP
+KW  - CSPM
+KW  - CWPP
+KW  - CIEM
+KW  - Landing Zones
+KW  - Infrastructure as Code
+KW  - Kubernetes Security
+KW  - Multi-Cloud
+KW  - SaaS Security Posture
+KW  - CMMI Level 5
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Application Security and Secure SDLC at CMMI Level 5: D-CISO Operating Blueprint, DevSecOps & API Defense, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25906124
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25906124
+L1  - https://zenodo.org/records/25906124/files/p05-appsec-sdlc.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25906123
+KW  - Application Security
+KW  - Secure SDLC
+KW  - DevSecOps
+KW  - API Security
+KW  - Software Supply Chain
+KW  - SBOM
+KW  - OWASP
+KW  - NIST SSDF
+KW  - CMMI Level 5
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Endpoint and Infrastructure Security at CMMI Level 5: D-CISO Operating Blueprint, EDR/XDR & Hardening, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25906167
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25906167
+L1  - https://zenodo.org/records/25906167/files/p06-endpoint-infrastructure.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25906166
+KW  - Endpoint Security
+KW  - Infrastructure Security
+KW  - EDR
+KW  - XDR
+KW  - Asset Inventory
+KW  - Security Hardening
+KW  - CIS Benchmarks
+KW  - Patch Management
+KW  - CMMI Level 5
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Vulnerability Management and Continuous Threat Exposure Management (CTEM) at CMMI Level 5: D-CISO Operating Blueprint and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25906187
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25906187
+L1  - https://zenodo.org/records/25906187/files/p07-vuln-ctem.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25906186
+KW  - Vulnerability Management
+KW  - Continuous Threat Exposure Management
+KW  - CTEM
+KW  - Exposure Management
+KW  - Risk-Based Prioritization
+KW  - CISA KEV
+KW  - EPSS
+KW  - Attack Surface Management
+KW  - CMMI Level 5
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Cyber Threat Intelligence (CTI) at CMMI Level 5: D-CISO Operating Blueprint, Intelligence-Driven Defense, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25906207
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25906207
+L1  - https://zenodo.org/records/25906207/files/p08-cti.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25906206
+KW  - Cyber Threat Intelligence
+KW  - CTI
+KW  - Intelligence-Driven Defense
+KW  - Threat Intelligence Lifecycle
+KW  - MITRE ATT&CK
+KW  - STIX
+KW  - TAXII
+KW  - Threat Hunting
+KW  - CMMI Level 5
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Security Operations Center (SOC) at CMMI Level 5: D-CISO Operating Blueprint, Detection Engineering & Autonomous Triage, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25905898
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25905898
+L1  - https://zenodo.org/records/25905898/files/p09-soc.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25905897
+KW  - Security Operations Center
+KW  - SOC
+KW  - Detection Engineering
+KW  - Autonomous Triage
+KW  - SOAR
+KW  - SIEM
+KW  - MITRE ATT&CK
+KW  - CMMI Level 5
+KW  - Auditor Workbook
+KW  - D-CISO
+KW  - Information Security Programs
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Cyber Incident Response and Digital Forensics (DFIR) at CMMI Level 5: D-CISO Operating Blueprint, Regulatory Breach Clocks, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25905935
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25905935
+L1  - https://zenodo.org/records/25905935/files/p10-incident-response-dfir.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25905934
+KW  - Incident Response
+KW  - Digital Forensics
+KW  - DFIR
+KW  - Breach Notification
+KW  - Regulatory Breach Clocks
+KW  - Chain of Custody
+KW  - SEC Item 1.05
+KW  - DORA
+KW  - CMMI Level 5
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Cyber Threat Emulation, Red Teaming, and Purple Teaming at CMMI Level 5: D-CISO Operating Blueprint, Continuous Control Validation, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25905952
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25905952
+L1  - https://zenodo.org/records/25905952/files/p11-threat-emulation-red-team.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25905951
+KW  - Red Teaming
+KW  - Purple Teaming
+KW  - Adversary Emulation
+KW  - Threat-Led Penetration Testing
+KW  - TIBER-EU
+KW  - DORA TLPT
+KW  - Continuous Control Validation
+KW  - Breach and Attack Simulation
+KW  - MITRE ATT&CK
+KW  - CMMI Level 5
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Cyber Resilience, Business Continuity, and Disaster Recovery (BCDR) at CMMI Level 5: D-CISO Operating Blueprint, Immutable Recovery, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25905955
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25905955
+L1  - https://zenodo.org/records/25905955/files/p12-bcdr-cyber-resilience.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25905954
+KW  - Cyber Resilience
+KW  - Business Continuity
+KW  - Disaster Recovery
+KW  - BCDR
+KW  - Immutable Backups
+KW  - Clean-Room Recovery
+KW  - Ransomware Recovery
+KW  - Operational Resilience
+KW  - CMMI Level 5
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Cybersecurity Risk Management and Governance (GRC) at CMMI Level 5: D-CISO Operating Blueprint, Quantified Risk & 3LoD Assurance, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25906278
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25906278
+L1  - https://zenodo.org/records/25906278/files/p13-cyber-risk-grc.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25906277
+KW  - Cybersecurity Risk Management
+KW  - GRC
+KW  - CMMI Level 5
+KW  - Three Lines Model
+KW  - FAIR
+KW  - Quantified Risk
+KW  - Risk Appetite
+KW  - Auditor Workbook
+KW  - NIST CSF 2.0
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Security Awareness, Culture, and Human Risk Management at CMMI Level 5: D-CISO Operating Blueprint, Behavioral Telemetry, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25906353
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25906353
+L1  - https://zenodo.org/records/25906353/files/p14-security-awareness-culture.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25906352
+KW  - Security Awareness
+KW  - Security Culture
+KW  - Human Risk Management
+KW  - CMMI Level 5
+KW  - Behavioral Telemetry
+KW  - Phishing Simulation
+KW  - Auditor Workbook
+KW  - NIST SP 800-50
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - Third-Party Cyber Risk Management (TPRM) and Supply Chain Security at CMMI Level 5: D-CISO Operating Blueprint, Continuous Vendor Assurance, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25906381
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25906381
+L1  - https://zenodo.org/records/25906381/files/p15-tprm-supply-chain.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25906380
+KW  - Third-Party Risk Management
+KW  - TPRM
+KW  - Supply Chain Security
+KW  - CMMI Level 5
+KW  - Continuous Vendor Assurance
+KW  - SBOM
+KW  - NIST SP 800-161
+KW  - DORA
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
+TY  - GEN
+AU  - Yellanki, Saikrishna
+TI  - AI Security and Governance Program at CMMI Level 5: D-CISO Operating Blueprint, NIST AI RMF & Agentic AI Controls, and Auditor Workbook
+PY  - 2027
+DA  - 2027/01/02
+DO  - 10.5281/zenodo.25906401
+PB  - Zenodo
+ET  - 1.0
+M3  - Report
+UR  - https://doi.org/10.5281/zenodo.25906401
+L1  - https://zenodo.org/records/25906401/files/p16-ai-security-governance.pdf
+LA  - en
+N1  - Affiliation: Independent. License: CC BY 4.0.
+N1  - Concept DOI (all versions): 10.5281/zenodo.25906400
+KW  - AI Security
+KW  - AI Governance
+KW  - CMMI Level 5
+KW  - NIST AI RMF
+KW  - ISO/IEC 42001
+KW  - Agentic AI
+KW  - OWASP
+KW  - EU AI Act
+KW  - Auditor Workbook
+KW  - D-CISO
+ER  - 
 TY  - CPAPER
 AU  - Yellanki, Saikrishna
 AU  - Lindskog, Dale
